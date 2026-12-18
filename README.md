@@ -29,8 +29,6 @@ Ayudo a creadores, artistas y negocios a verse profesionales y conseguir más cl
 
 Escríbeme y te mando una **muestra gratis** antes de que decidas.
 
-## 📍 Desde República Dominicana 🇩🇴 para todo el mundo
-
 <div align="center">
 
 **¿Listo para hacer crecer tu marca?**
